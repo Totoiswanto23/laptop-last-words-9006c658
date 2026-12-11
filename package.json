@@ -1,1 +1,1 @@
-{"name":"laptop-last-words-9006c658","private":true,"type":"module","version":"1.0.0"}
+{"description":"A dying laptop's funniest one-line last words at 1% battery.","engines":{"node":">=22.18"},"keywords":["laptop","last-words","one-liner"],"license":"MIT","main":"main.ts","name":"laptop-last-words-9006c658","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
